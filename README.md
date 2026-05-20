@@ -1,5 +1,7 @@
 # YarosXO
 
+# This project is not supported anymore, see: https://github.com/YarosIshkov2005/YellowPather-Lite.git
+
 My second library, where I implemented the classic game: Tic-Tac-Toe, using Tkinter for the frontend and Pygame for the backend. Enjoy 😉!
 
 ## Table of Contents
