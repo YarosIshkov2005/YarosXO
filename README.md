@@ -1,6 +1,6 @@
 # YarosXO
 
-# This project is not supported anymore, see: https://github.com/YarosIshkov2005/YellowPather-Lite.git
+**This project is no longer supported, as a new one is being developed Holmium File Explorer: https://github.com/TermoRadiactiveCat/Holmium-File-Explorer.git**
 
 My second library, where I implemented the classic game: Tic-Tac-Toe, using Tkinter for the frontend and Pygame for the backend. Enjoy 😉!
 
@@ -228,4 +228,4 @@ This project is distributed under the MIT License. For more details, see the [LI
 
 ---
 
-Developed with ❤️ by Yaroslav Ishkov (YarosIshkov2005).
+Developed with ❤️ by TermoRadiactiveCat (TermoRadiactiveCat).
